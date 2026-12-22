@@ -1,0 +1,74 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Povezava z računom NGEN Star",
+        "description": "Prijavi se z računom SG Connect. Če ima račun samo eno lokacijo NGEN Star, pusti ID lokacije prazen.",
+        "data": {
+          "username": "E-pošta",
+          "password": "Geslo",
+          "site_id": "ID lokacije (izbirno)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Ponovna povezava s SG Connect",
+        "data": {
+          "password": "Geslo"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "SG Connect je zavrnil e-pošto ali geslo.",
+      "unknown_site": "Vnesi ID lokacije NGEN Star iz tega računa.",
+      "cannot_connect": "Prijava ali obnovitev seje SG Connect ni uspela."
+    },
+    "abort": {
+      "already_configured": "Ta lokacija je že nastavljena.",
+      "reauth_successful": "Prijava v SG Connect je posodobljena."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Urnik polnjenja baterije",
+        "description": "Izberi urnik, ki si ga za to lokacijo ustvaril v SG Connect. Z izbiro — lahko izbor počistiš. S tem urnika ne vklopiš ali izklopiš.",
+        "data": {
+          "schedule_id": "Urnik polnjenja"
+        }
+      }
+    },
+    "error": {
+      "unknown_schedule": "Ta urnik ni več na voljo. Izberi obstoječi urnik."
+    },
+    "abort": {
+      "entry_not_loaded": "Pred izbiro urnika mora biti SG Connect povezan.",
+      "cannot_fetch_schedules": "Seznama urnikov iz SG Connect ni bilo mogoče prebrati."
+    }
+  },
+  "entity": {
+    "switch": {
+      "grid_charging_schedule": {
+        "name": "Urnik polnjenja iz omrežja"
+      },
+      "peak_shaving": {
+        "name": "Omejevanje konic"
+      }
+    },
+    "binary_sensor": {
+      "battery_charging": {
+        "name": "Baterija se polni"
+      },
+      "sg_brain_enabled": {
+        "name": "SG Brain vklopljen"
+      },
+      "sg_brain_supported": {
+        "name": "SG Brain podprt"
+      }
+    },
+    "number": {
+      "backup_reserve": {
+        "name": "Rezerva baterije za izpad"
+      }
+    }
+  }
+}

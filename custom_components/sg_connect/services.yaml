@@ -1,0 +1,15 @@
+set_charging_schedule:
+  name: Set charging schedule
+  description: Enable or disable time-based battery control for one SG Connect site.
+  fields:
+    enabled:
+      name: Enabled
+      required: true
+      selector:
+        boolean: {}
+    config_entry_id:
+      name: SG Connect site
+      description: Choose the site when more than one SG Connect entry is loaded.
+      selector:
+        config_entry:
+          integration: sg_connect

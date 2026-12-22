@@ -1,0 +1,74 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect your NGEN Star account",
+        "description": "Sign in with your SG Connect account. Leave the site ID blank if the account has one NGEN Star site.",
+        "data": {
+          "username": "Email",
+          "password": "Password",
+          "site_id": "Site ID (optional)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reconnect to SG Connect",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "SG Connect rejected the email or password.",
+      "unknown_site": "Enter an NGEN Star site ID from this account.",
+      "cannot_connect": "Could not sign in and renew the SG Connect session."
+    },
+    "abort": {
+      "already_configured": "This site is already configured.",
+      "reauth_successful": "SG Connect authentication was updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Battery charging schedule",
+        "description": "Choose a schedule created in SG Connect for this site. Use — to clear the selection. This does not turn the schedule on or off.",
+        "data": {
+          "schedule_id": "Charging schedule"
+        }
+      }
+    },
+    "error": {
+      "unknown_schedule": "This schedule is no longer available. Choose a current schedule."
+    },
+    "abort": {
+      "entry_not_loaded": "SG Connect must be connected before you can choose a schedule.",
+      "cannot_fetch_schedules": "Could not read the schedule list from SG Connect."
+    }
+  },
+  "entity": {
+    "switch": {
+      "grid_charging_schedule": {
+        "name": "Grid charging schedule"
+      },
+      "peak_shaving": {
+        "name": "Peak shaving"
+      }
+    },
+    "binary_sensor": {
+      "battery_charging": {
+        "name": "Battery is charging"
+      },
+      "sg_brain_enabled": {
+        "name": "SG Brain enabled"
+      },
+      "sg_brain_supported": {
+        "name": "SG Brain supported"
+      }
+    },
+    "number": {
+      "backup_reserve": {
+        "name": "Battery backup reserve"
+      }
+    }
+  }
+}
