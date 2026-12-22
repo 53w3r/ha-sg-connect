@@ -36,8 +36,6 @@ data:
   enabled: true
 ```
 
-Upgrading from an earlier local installation? Select the existing schedule once in **Configure**. The domain, entity unique IDs and action name are retained. The schedule sensor now uses its name as the state and exposes periods in the `periods` attribute.
-
 ## Entities
 
 | Group | Data and controls |
@@ -51,11 +49,3 @@ If charging cannot be enabled, check the selected schedule, other active battery
 ## Slovenščina
 
 V Home Assistantu dodaj **SG Connect (NGEN)** in se prijavi z računom SG Connect. V aplikaciji SG Connect nastavi dneve in ure polnjenja. V Home Assistantu odpri **Naprave in storitve → SG Connect (NGEN) → Konfiguriraj** ter izberi urnik. Stikalo na napravi upravlja časovno polnjenje za izbrano lokacijo.
-
-<!--ha-marketplace:exclude-start-->
-## Release checklist
-
-- When ready to publish, create the public `53w3r/ha-sg-connect` repository with Issues enabled, a description and topics such as `home-assistant`, `hacs` and `ngen`.
-- Confirm the MIT license, repository owner and URLs in the manifest. Verify the HACS, hassfest and test jobs after the first push.
-- Test installation from a release on a separate Home Assistant instance. Publish a GitHub Release with a tag matching the manifest version, then follow the [catalog submission guide](https://contributors.home-assistant.io/marketplace/guides/catalog/).
-<!--ha-marketplace:exclude-end-->
